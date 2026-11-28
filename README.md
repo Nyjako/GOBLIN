@@ -53,6 +53,7 @@ Since everything is header-only, installation is just:
 | `fnv1a.h` | Fast FNV-1a hash function |
 | `md5.h` | Computes MD5 hashes |
 | `secure_compare.h` | Compares secrets without leaking timing info |
+| `secret_redact.h` | Turns a secret into a short, safe-to-log stand-in |
 
 **Files & system**
 
@@ -85,6 +86,7 @@ Since everything is header-only, installation is just:
 | Header | What it does |
 | --- | --- |
 | `dyn_array.h` | A growable array (like a simple vector) |
+| `arena.h` | A bump/arena allocator: alloc many, free them all at once |
 | `diagnostic.h` | Macros for TODOs, unreachable code, and fatal errors |
 | `window.h` | Opens a window and draws to its pixels |
 
